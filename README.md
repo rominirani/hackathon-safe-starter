@@ -120,6 +120,7 @@ hackathon-safe-starter/
 
 ## Resources
 
+- 📖 Original Blog Post : [The Hackathon Security Guide: How to Vibe-Code Without Burning Down Your Project](https://github.com/rominirani/hackathon-safe-starter)
 - 📖 [Hackathon Security Bible](https://github.com/rominirani/hackathon-safe-starter/blob/main/WALKTHROUGH.md) — Full walkthrough guide
 - 🔍 [Gitleaks](https://github.com/gitleaks/gitleaks) — Secret scanner
 - 🔐 [GitHub Secret Scanning](https://docs.github.com/en/code-security/secret-scanning) — Built-in GitHub protection
