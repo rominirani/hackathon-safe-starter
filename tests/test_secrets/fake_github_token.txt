@@ -1,0 +1,4 @@
+# This file contains a fake GitHub Personal Access Token for testing gitleaks detection.
+# Pattern: ghp_ followed by 36 alphanumeric characters
+
+GITHUB_TOKEN=ghp_r8K2mQ5xN7vJ3pL9wT4yH6bA1cD8eF0gR2iS

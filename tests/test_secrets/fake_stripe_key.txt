@@ -1,0 +1,4 @@
+# This file contains fake Stripe keys for testing gitleaks detection.
+# Pattern: sk_live_ or sk_test_ followed by alphanumeric characters
+
+STRIPE_SECRET_KEY=sk_test_4eC39HqLyjWDarjtT1zdp7dc

@@ -1,0 +1,10 @@
+{
+  "type": "service_account",
+  "project_id": "hackathon-fake-project",
+  "private_key_id": "abc123def456ghi789jkl012mno345pqr678stu9",
+  "private_key": "-----BEGIN RSA PRIVATE KEY-----\nMIIEpAIBAAKCAQEA0Z3VS5JJcds3xfn/ygWyF8PbnGy5AsByzaXFAKpLe4UFbt5Y\nhBwVnUOblERBEMa5kB2FAKE0HACKATHON0DEMO0KEY00000000000000000000\n0000000000000000000000000000000000000000000000000000000000000000\n-----END RSA PRIVATE KEY-----\n",
+  "client_email": "fake-sa@hackathon-fake-project.iam.gserviceaccount.com",
+  "client_id": "123456789012345678901",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token"
+}

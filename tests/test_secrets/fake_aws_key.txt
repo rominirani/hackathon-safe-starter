@@ -1,0 +1,4 @@
+# This file contains a pattern that triggers gitleaks detection for AWS keys.
+# Pattern: AKIA followed by 16 uppercase alphanumeric characters
+
+AWS_ACCESS_KEY_ID=AKIAIOSFODNN7HACKATHON
